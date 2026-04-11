@@ -1,0 +1,15 @@
+units metal
+dimension 3
+boundary f f f
+atom_style atomic
+
+read_data nickel_spring.data
+pair_style eam/alloy/omp
+pair_coeff * * NiAlH_jea.eam.alloy Ni
+
+min_style cg
+minimize 1.0e-12 1.0e-14 20000 50000
+
+write_data nickel_spring_relaxed_base.data
+
+print "RELAXATION COMPLETE"

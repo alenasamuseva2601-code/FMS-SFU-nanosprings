@@ -1,0 +1,175 @@
+clear
+units metal
+boundary f f f
+atom_style atomic
+read_data struct_-0.15.data
+pair_style eam/alloy
+pair_coeff * * NiAlH_jea.eam.alloy Ni Ni Ni
+
+group bottom type 2
+group top type 3
+
+# ВОТ ОНО - ИСПРАВЛЕНИЕ! 
+# NULL по X и Y разрешает пружине свободно раскручиваться!
+fix f_bot bottom setforce NULL NULL 0.0
+fix f_top top setforce NULL NULL 0.0
+
+thermo 100
+thermo_style custom step pe
+
+# Высокая точность: 1e-10
+minimize 1e-10 1e-10 5000 50000
+
+variable pe equal pe
+print "-0.15 ${pe}" append energy_results.txt
+print "--- ГОТОВО ДЛЯ -0.15 ---"
+clear
+units metal
+boundary f f f
+atom_style atomic
+read_data struct_-0.1.data
+pair_style eam/alloy
+pair_coeff * * NiAlH_jea.eam.alloy Ni Ni Ni
+
+group bottom type 2
+group top type 3
+
+# ВОТ ОНО - ИСПРАВЛЕНИЕ! 
+# NULL по X и Y разрешает пружине свободно раскручиваться!
+fix f_bot bottom setforce NULL NULL 0.0
+fix f_top top setforce NULL NULL 0.0
+
+thermo 100
+thermo_style custom step pe
+
+# Высокая точность: 1e-10
+minimize 1e-10 1e-10 5000 50000
+
+variable pe equal pe
+print "-0.1 ${pe}" append energy_results.txt
+print "--- ГОТОВО ДЛЯ -0.1 ---"
+clear
+units metal
+boundary f f f
+atom_style atomic
+read_data struct_-0.05.data
+pair_style eam/alloy
+pair_coeff * * NiAlH_jea.eam.alloy Ni Ni Ni
+
+group bottom type 2
+group top type 3
+
+# ВОТ ОНО - ИСПРАВЛЕНИЕ! 
+# NULL по X и Y разрешает пружине свободно раскручиваться!
+fix f_bot bottom setforce NULL NULL 0.0
+fix f_top top setforce NULL NULL 0.0
+
+thermo 100
+thermo_style custom step pe
+
+# Высокая точность: 1e-10
+minimize 1e-10 1e-10 5000 50000
+
+variable pe equal pe
+print "-0.05 ${pe}" append energy_results.txt
+print "--- ГОТОВО ДЛЯ -0.05 ---"
+clear
+units metal
+boundary f f f
+atom_style atomic
+read_data struct_0.0.data
+pair_style eam/alloy
+pair_coeff * * NiAlH_jea.eam.alloy Ni Ni Ni
+
+group bottom type 2
+group top type 3
+
+# ВОТ ОНО - ИСПРАВЛЕНИЕ! 
+# NULL по X и Y разрешает пружине свободно раскручиваться!
+fix f_bot bottom setforce NULL NULL 0.0
+fix f_top top setforce NULL NULL 0.0
+
+thermo 100
+thermo_style custom step pe
+
+# Высокая точность: 1e-10
+minimize 1e-10 1e-10 5000 50000
+
+variable pe equal pe
+print "0.0 ${pe}" append energy_results.txt
+print "--- ГОТОВО ДЛЯ 0.0 ---"
+clear
+units metal
+boundary f f f
+atom_style atomic
+read_data struct_0.05.data
+pair_style eam/alloy
+pair_coeff * * NiAlH_jea.eam.alloy Ni Ni Ni
+
+group bottom type 2
+group top type 3
+
+# ВОТ ОНО - ИСПРАВЛЕНИЕ! 
+# NULL по X и Y разрешает пружине свободно раскручиваться!
+fix f_bot bottom setforce NULL NULL 0.0
+fix f_top top setforce NULL NULL 0.0
+
+thermo 100
+thermo_style custom step pe
+
+# Высокая точность: 1e-10
+minimize 1e-10 1e-10 5000 50000
+
+variable pe equal pe
+print "0.05 ${pe}" append energy_results.txt
+print "--- ГОТОВО ДЛЯ 0.05 ---"
+clear
+units metal
+boundary f f f
+atom_style atomic
+read_data struct_0.1.data
+pair_style eam/alloy
+pair_coeff * * NiAlH_jea.eam.alloy Ni Ni Ni
+
+group bottom type 2
+group top type 3
+
+# ВОТ ОНО - ИСПРАВЛЕНИЕ! 
+# NULL по X и Y разрешает пружине свободно раскручиваться!
+fix f_bot bottom setforce NULL NULL 0.0
+fix f_top top setforce NULL NULL 0.0
+
+thermo 100
+thermo_style custom step pe
+
+# Высокая точность: 1e-10
+minimize 1e-10 1e-10 5000 50000
+
+variable pe equal pe
+print "0.1 ${pe}" append energy_results.txt
+print "--- ГОТОВО ДЛЯ 0.1 ---"
+clear
+units metal
+boundary f f f
+atom_style atomic
+read_data struct_0.15.data
+pair_style eam/alloy
+pair_coeff * * NiAlH_jea.eam.alloy Ni Ni Ni
+
+group bottom type 2
+group top type 3
+
+# ВОТ ОНО - ИСПРАВЛЕНИЕ! 
+# NULL по X и Y разрешает пружине свободно раскручиваться!
+fix f_bot bottom setforce NULL NULL 0.0
+fix f_top top setforce NULL NULL 0.0
+
+thermo 100
+thermo_style custom step pe
+
+# Высокая точность: 1e-10
+minimize 1e-10 1e-10 5000 50000
+
+variable pe equal pe
+print "0.15 ${pe}" append energy_results.txt
+print "--- ГОТОВО ДЛЯ 0.15 ---"
